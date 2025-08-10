@@ -1,0 +1,72 @@
+body {
+  background: #f6f8fa;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  transition: background 0.3s;
+}
+body.dark-mode {
+  background: #181a20;
+}
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 32px 24px;
+  transition: background 0.3s, color 0.3s;
+}
+body.dark-mode .container {
+  background: #23272f;
+  color: #e3eafc;
+}
+.lang-switch {
+  text-align: right;
+  margin-bottom: 18px;
+}
+.lang-switch button {
+  background: #e3eafc;
+  border: none;
+  color: #2d3a4a;
+  padding: 8px 16px;
+  margin-left: 6px;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.lang-switch button.active {
+  background: #2563eb;
+  color: #fff;
+}
+body.dark-mode .lang-switch button {
+  background: #23272f;
+  color: #e3eafc;
+}
+body.dark-mode .lang-switch button.active {
+  background: #2563eb;
+  color: #fff;
+}
+h2 {
+  color: #2563eb;
+  margin-top: 0;
+}
+body.dark-mode h2 {
+  color: #60a5fa;
+}
+ul {
+  padding-left: 20px;
+}
+ul li {
+  margin-bottom: 6px;
+}
+body.dark-mode ul li {
+  color: #e3eafc;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin: 10px;
+    padding: 16px 8px;
+  }
+}

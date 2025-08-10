@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidade</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="lang-switch">
+        <button id="lang-pt" class="active">Português</button>
+        <button id="lang-en">English</button>
+        <button id="theme-toggle" style="float: left; margin-right: 10px">
+          🌙 Modo Escuro
+        </button>
+      </div>
+      <div id="privacy-pt">
+        <h2>Política de Privacidade</h2>
+        <p>
+          Este aplicativo de criptomoedas foi desenvolvido para fornecer
+          informações atualizadas sobre os valores das principais moedas
+          digitais, de forma simples e transparente.
+        </p>
+        <p>
+          O funcionamento do aplicativo é totalmente informativo: não há
+          necessidade de cadastro, login ou fornecimento de qualquer dado
+          pessoal para utilizar as funcionalidades.
+        </p>
+        <ul>
+          <li>Não solicitamos ou registramos dados pessoais.</li>
+          <li>Não usamos cookies ou rastreamento.</li>
+          <li>Sem integração com serviços de terceiros que coletam dados.</li>
+        </ul>
+        <p>
+          Todos os dados exibidos são públicos e obtidos de fontes confiáveis do
+          mercado de criptomoedas. O usuário tem total liberdade para consultar
+          os valores sem qualquer preocupação com privacidade.
+        </p>
+        <p>
+          Priorizamos a segurança e a transparência. Caso haja mudanças nesta
+          política, avisaremos de forma clara e objetiva.
+        </p>
+      </div>
+      <div id="privacy-en" style="display: none">
+        <h2>Privacy Policy</h2>
+        <p>
+          This cryptocurrency app is designed to provide up-to-date information
+          about the values of major digital currencies, in a simple and
+          transparent way.
+        </p>
+        <p>
+          The app is purely informational: there is no need for registration,
+          login, or providing any personal data to use its features.
+        </p>
+        <ul>
+          <li>No personal data is requested or recorded.</li>
+          <li>No cookies or tracking are used.</li>
+          <li>No integration with third-party data services.</li>
+        </ul>
+        <p>
+          All displayed data is public and sourced from reliable cryptocurrency
+          market sources. Users are free to consult values without any privacy
+          concerns.
+        </p>
+        <p>
+          We prioritize security and transparency. If this policy changes, we
+          will notify users clearly and objectively.
+        </p>
+      </div>
+    </div>
+    <script>
+      const ptBtn = document.getElementById("lang-pt");
+      const enBtn = document.getElementById("lang-en");
+      const ptDiv = document.getElementById("privacy-pt");
+      const enDiv = document.getElementById("privacy-en");
+      const themeBtn = document.getElementById("theme-toggle");
+      ptBtn.onclick = function () {
+        ptDiv.style.display = "";
+        enDiv.style.display = "none";
+        ptBtn.classList.add("active");
+        enBtn.classList.remove("active");
+      };
+      enBtn.onclick = function () {
+        ptDiv.style.display = "none";
+        enDiv.style.display = "";
+        enBtn.classList.add("active");
+        ptBtn.classList.remove("active");
+      };
+      function setTheme(dark) {
+        document.body.classList.toggle("dark-mode", dark);
+        themeBtn.textContent = dark ? "☀️ Modo Claro" : "🌙 Modo Escuro";
+      }
+      themeBtn.onclick = function () {
+        const isDark = !document.body.classList.contains("dark-mode");
+        setTheme(isDark);
+      };
+      // Iniciar em modo escuro
+      setTheme(true);
+    </script>
+  </body>
+</html>
